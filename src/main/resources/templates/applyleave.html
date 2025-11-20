@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Apply Leave</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-5 col-md-6">
+
+    <div class="card shadow p-4">
+        <h3>Apply Leave</h3>
+        <hr>
+
+        <form action="/applyleave" method="post">
+
+            <div class="mb-3">
+                <label>Start Date:</label>
+                <input type="date" name="startDate" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+                <label>End Date:</label>
+                <input type="date" name="endDate" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+                <label>Reason:</label>
+                <input type="text" name="reason" class="form-control" required>
+            </div>
+
+            <button class="btn btn-primary w-100">Apply</button>
+        </form>
+
+        <a href="/dashboard" class="btn btn-link w-100 mt-3">Back</a>
+    </div>
+
+</div>
+
+</body>
+</html>
